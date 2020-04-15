@@ -10,7 +10,7 @@
 - [Add Floating Action Button.](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/wiki/Add-Floating-Action-Button)
 
 - [Add RecyclerView.](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/wiki/Add-RecyclerView)
-<br>More about RecyclerView: ["Getting Started With RecyclerView and CardView"](https://code.tutsplus.com/tutorials/getting-started-with-recyclerview-and-cardview-on-android--cms-23465) or ["Updating data in RecyclerView"](https://medium.com/@suragch/updating-data-in-an-android-recyclerview-842e56adbfd8).</br>
+<br>More about RecyclerView:</br> <br>["Getting Started With RecyclerView and CardView"](https://code.tutsplus.com/tutorials/getting-started-with-recyclerview-and-cardview-on-android--cms-23465)</br> <br>["Updating data in RecyclerView"](https://medium.com/@suragch/updating-data-in-an-android-recyclerview-842e56adbfd8).</br>
 
 - [Read data from JSON.](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/wiki/Read-data-from-JSON)
 
