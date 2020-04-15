@@ -9,6 +9,8 @@
 
 - [Add Floating Action Button.](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/wiki/Add-Floating-Action-Button)
 
+- [Add RecyclerView.](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/wiki/Add-RecyclerView)
+
 - [Read data from JSON.](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/wiki/Read-data-from-JSON)
 
 - [How i created json file model.](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/blob/master/other/TestJSON.java)
