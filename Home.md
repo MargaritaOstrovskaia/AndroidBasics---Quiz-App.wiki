@@ -5,4 +5,8 @@
 
 [Create Custom AlertDialog](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/wiki/Custom-AlertDialog)
 
+[Views verification](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/wiki/Views-verification)
+
+[Add Menu](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/wiki/Add-Menu)
+
 
