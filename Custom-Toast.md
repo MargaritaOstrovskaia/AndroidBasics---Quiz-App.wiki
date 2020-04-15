@@ -17,7 +17,7 @@ Create a xml layouts by right clicking on `res/layout -> New -> Layout Resource 
         android:padding="8dp" >
 
         <TextView
-            android:id="@+id/toast_name"
+            android:id="@+id/name"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_margin="5dp"
@@ -39,8 +39,8 @@ Call Toast from your `MainActivity.java`
         View toastLayout = inflater.inflate(R.layout.custom_toast_layout,
                 (ViewGroup) findViewById(R.id.toast_layout_root));
 
-        TextView alName = toastLayout.findViewById(R.id.toast_name);
-        alName.setText(String.format("%s %s", name, lastName));
+        TextView name = toastLayout.findViewById(R.id.name);
+        name.setText(String.format("%s %s", name, lastName));
 
         // other code with Toast views
 
