@@ -78,3 +78,7 @@ In your activity (QuizActivity.java):
 ```
 
 And you need to create adapter for RecyclerView: [mine here](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/blob/master/QuizApp/app/src/main/java/com/ostrov/quizapp/RVAdapter.java).
+
+### Also, you can read simple examples here:
+- [Getting Started With RecyclerView and CardView.](https://code.tutsplus.com/tutorials/getting-started-with-recyclerview-and-cardview-on-android--cms-23465)
+- [Updating data in RecyclerView.](https://medium.com/@suragch/updating-data-in-an-android-recyclerview-842e56adbfd8)
