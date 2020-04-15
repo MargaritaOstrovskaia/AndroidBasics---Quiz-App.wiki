@@ -9,4 +9,6 @@
 
 [Add Menu](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/wiki/Add-Menu)
 
+[Read data from JSON](https://github.com/MargaritaOstrovskaia/AndroidBasics---Quiz-App/wiki/Read-data-from-JSON)
+
 
