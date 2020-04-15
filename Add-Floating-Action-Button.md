@@ -1,0 +1,34 @@
+### activity_quiz.xml
+```java
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".QuizActivity" >
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="10dp"
+        android:src="@drawable/ic_action_check"
+        app:elevation="6dp"
+        app:fabSize="mini"
+        android:onClick="onClickCheckAnswers" />
+
+</FrameLayout>
+```
+
+More read in [MATERIAL DESIGN](https://material.io/develop/android/components/floating-action-button/).
+
+Find free icons [here](https://icons8.com/icons/set/file).
